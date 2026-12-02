@@ -1,0 +1,16 @@
+{
+  "name": "dh-preorder",
+  "version": "1.0.0",
+  "description": "School Dining Hall (DH) meal pre-ordering + AI demand forecasting to cut food waste",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "reseed": "node scripts/reseed.js",
+    "test": "node scripts/selftest.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {},
+  "license": "MIT"
+}

@@ -1,0 +1,759 @@
+{
+  "schoolName": "KPRIET",
+  "hallName": "DH — Main Dining Hall",
+  "currency": "Rs.",
+  "studentsOnCampus": 1400,
+  "preorderDaysAhead": 7,
+  "serviceLevel": 0.95,
+  "demoMode": true,
+  "chefContact": "chef@kpriet.ac.in",
+  "meals": [
+    {
+      "code": "BREAKFAST",
+      "name": "Breakfast",
+      "start": "07:00",
+      "end": "09:00",
+      "cutoffMinutes": 90,
+      "baseDiners": 820,
+      "groups": [
+        {
+          "key": "drink",
+          "label": "Drink",
+          "required": true
+        },
+        {
+          "key": "starch",
+          "label": "Starch",
+          "required": true
+        },
+        {
+          "key": "protein",
+          "label": "Protein",
+          "required": true
+        },
+        {
+          "key": "extra",
+          "label": "Fruit (optional)",
+          "required": false
+        }
+      ]
+    },
+    {
+      "code": "LUNCH",
+      "name": "Lunch",
+      "start": "12:30",
+      "end": "14:00",
+      "cutoffMinutes": 120,
+      "baseDiners": 1150,
+      "groups": [
+        {
+          "key": "starch",
+          "label": "Starch",
+          "required": true
+        },
+        {
+          "key": "main",
+          "label": "Main",
+          "required": true
+        },
+        {
+          "key": "veg",
+          "label": "Vegetable",
+          "required": true
+        },
+        {
+          "key": "extra",
+          "label": "Fruit / drink (optional)",
+          "required": false
+        }
+      ]
+    },
+    {
+      "code": "DINNER",
+      "name": "Dinner",
+      "start": "18:30",
+      "end": "20:00",
+      "cutoffMinutes": 120,
+      "baseDiners": 1020,
+      "groups": [
+        {
+          "key": "starch",
+          "label": "Starch",
+          "required": true
+        },
+        {
+          "key": "main",
+          "label": "Main",
+          "required": true
+        },
+        {
+          "key": "veg",
+          "label": "Vegetable",
+          "required": true
+        },
+        {
+          "key": "extra",
+          "label": "Fruit / drink (optional)",
+          "required": false
+        }
+      ]
+    }
+  ],
+  "items": {
+    "tea": {
+      "name": "Milky Tea",
+      "emoji": "🍵",
+      "portionG": 250,
+      "cost": 8,
+      "popularity": 1.35,
+      "plateWaste": 0.03
+    },
+    "porridge": {
+      "name": "Uji Porridge",
+      "emoji": "🥣",
+      "portionG": 300,
+      "cost": 10,
+      "popularity": 1.05,
+      "plateWaste": 0.07
+    },
+    "juice": {
+      "name": "Fruit Juice",
+      "emoji": "🧃",
+      "portionG": 250,
+      "cost": 25,
+      "popularity": 0.75,
+      "plateWaste": 0.04
+    },
+    "bread": {
+      "name": "Bread & Jam",
+      "emoji": "🍞",
+      "portionG": 120,
+      "cost": 12,
+      "popularity": 1.25,
+      "plateWaste": 0.06
+    },
+    "mandazi": {
+      "name": "Mandazi (2 pc)",
+      "emoji": "🍩",
+      "portionG": 100,
+      "cost": 10,
+      "popularity": 1.15,
+      "plateWaste": 0.05
+    },
+    "chapati": {
+      "name": "Chapati",
+      "emoji": "🫓",
+      "portionG": 90,
+      "cost": 15,
+      "popularity": 1.3,
+      "plateWaste": 0.05
+    },
+    "eggs": {
+      "name": "Boiled Eggs (2)",
+      "emoji": "🥚",
+      "portionG": 110,
+      "cost": 20,
+      "popularity": 1.1,
+      "plateWaste": 0.04
+    },
+    "sausages": {
+      "name": "Sausages (2)",
+      "emoji": "🌭",
+      "portionG": 100,
+      "cost": 30,
+      "popularity": 0.95,
+      "plateWaste": 0.06
+    },
+    "beans_b": {
+      "name": "Stewed Beans",
+      "emoji": "🫘",
+      "portionG": 180,
+      "cost": 18,
+      "popularity": 0.85,
+      "plateWaste": 0.1
+    },
+    "rice": {
+      "name": "Steamed Rice",
+      "emoji": "🍚",
+      "portionG": 250,
+      "cost": 18,
+      "popularity": 1.4,
+      "plateWaste": 0.07
+    },
+    "ugali": {
+      "name": "Ugali",
+      "emoji": "🍥",
+      "portionG": 300,
+      "cost": 15,
+      "popularity": 1.2,
+      "plateWaste": 0.1
+    },
+    "pilau": {
+      "name": "Pilau Rice",
+      "emoji": "🍛",
+      "portionG": 260,
+      "cost": 32,
+      "popularity": 1.55,
+      "plateWaste": 0.06
+    },
+    "pasta": {
+      "name": "Pasta",
+      "emoji": "🍝",
+      "portionG": 250,
+      "cost": 28,
+      "popularity": 1.0,
+      "plateWaste": 0.08
+    },
+    "potatoes": {
+      "name": "Lyonnaise Potatoes",
+      "emoji": "🥔",
+      "portionG": 240,
+      "cost": 20,
+      "popularity": 1.05,
+      "plateWaste": 0.08
+    },
+    "beef": {
+      "name": "Beef Stew",
+      "emoji": "🍲",
+      "portionG": 180,
+      "cost": 55,
+      "popularity": 1.3,
+      "plateWaste": 0.07
+    },
+    "chicken": {
+      "name": "Chicken Stew",
+      "emoji": "🍗",
+      "portionG": 200,
+      "cost": 60,
+      "popularity": 1.5,
+      "plateWaste": 0.06
+    },
+    "fish": {
+      "name": "Tilapia (fried)",
+      "emoji": "🐟",
+      "portionG": 220,
+      "cost": 65,
+      "popularity": 1.15,
+      "plateWaste": 0.11
+    },
+    "beans": {
+      "name": "Bean Stew",
+      "emoji": "🫘",
+      "portionG": 200,
+      "cost": 20,
+      "popularity": 0.9,
+      "plateWaste": 0.1
+    },
+    "lentils": {
+      "name": "Lentil Curry",
+      "emoji": "🥘",
+      "portionG": 200,
+      "cost": 22,
+      "popularity": 0.95,
+      "plateWaste": 0.09
+    },
+    "sukuma": {
+      "name": "Sukuma Wiki",
+      "emoji": "🥬",
+      "portionG": 120,
+      "cost": 12,
+      "popularity": 1.2,
+      "plateWaste": 0.13
+    },
+    "cabbage": {
+      "name": "Sautéed Cabbage",
+      "emoji": "🥗",
+      "portionG": 120,
+      "cost": 10,
+      "popularity": 1.0,
+      "plateWaste": 0.12
+    },
+    "spinach": {
+      "name": "Creamed Spinach",
+      "emoji": "🌿",
+      "portionG": 120,
+      "cost": 14,
+      "popularity": 0.9,
+      "plateWaste": 0.11
+    },
+    "carrots": {
+      "name": "Carrots & Peas",
+      "emoji": "🥕",
+      "portionG": 120,
+      "cost": 13,
+      "popularity": 0.95,
+      "plateWaste": 0.1
+    },
+    "salad": {
+      "name": "Garden Salad",
+      "emoji": "🥗",
+      "portionG": 100,
+      "cost": 14,
+      "popularity": 0.8,
+      "plateWaste": 0.15
+    },
+    "banana": {
+      "name": "Banana",
+      "emoji": "🍌",
+      "portionG": 100,
+      "cost": 12,
+      "popularity": 1.1,
+      "plateWaste": 0.05
+    },
+    "orange": {
+      "name": "Orange",
+      "emoji": "🍊",
+      "portionG": 150,
+      "cost": 15,
+      "popularity": 1.0,
+      "plateWaste": 0.06
+    },
+    "yoghurt": {
+      "name": "Yoghurt Cup",
+      "emoji": "🥛",
+      "portionG": 150,
+      "cost": 25,
+      "popularity": 0.85,
+      "plateWaste": 0.04
+    }
+  },
+  "menuCycle": [
+    {
+      "day": "Sunday",
+      "BREAKFAST": {
+        "drink": [
+          "tea",
+          "porridge"
+        ],
+        "starch": [
+          "bread",
+          "mandazi"
+        ],
+        "protein": [
+          "eggs",
+          "beans_b"
+        ],
+        "extra": [
+          "banana"
+        ]
+      },
+      "LUNCH": {
+        "starch": [
+          "rice",
+          "pilau"
+        ],
+        "main": [
+          "chicken",
+          "beans"
+        ],
+        "veg": [
+          "cabbage",
+          "carrots"
+        ],
+        "extra": [
+          "orange",
+          "yoghurt"
+        ]
+      },
+      "DINNER": {
+        "starch": [
+          "ugali",
+          "rice"
+        ],
+        "main": [
+          "beef",
+          "lentils"
+        ],
+        "veg": [
+          "sukuma",
+          "spinach"
+        ],
+        "extra": [
+          "banana"
+        ]
+      }
+    },
+    {
+      "day": "Monday",
+      "BREAKFAST": {
+        "drink": [
+          "tea",
+          "porridge",
+          "juice"
+        ],
+        "starch": [
+          "bread",
+          "chapati"
+        ],
+        "protein": [
+          "eggs",
+          "sausages"
+        ],
+        "extra": [
+          "banana",
+          "orange"
+        ]
+      },
+      "LUNCH": {
+        "starch": [
+          "rice",
+          "ugali"
+        ],
+        "main": [
+          "beef",
+          "beans"
+        ],
+        "veg": [
+          "sukuma",
+          "cabbage"
+        ],
+        "extra": [
+          "orange",
+          "yoghurt"
+        ]
+      },
+      "DINNER": {
+        "starch": [
+          "rice",
+          "potatoes"
+        ],
+        "main": [
+          "chicken",
+          "lentils"
+        ],
+        "veg": [
+          "carrots",
+          "spinach"
+        ],
+        "extra": [
+          "banana"
+        ]
+      }
+    },
+    {
+      "day": "Tuesday",
+      "BREAKFAST": {
+        "drink": [
+          "tea",
+          "porridge"
+        ],
+        "starch": [
+          "mandazi",
+          "bread"
+        ],
+        "protein": [
+          "beans_b",
+          "eggs"
+        ],
+        "extra": [
+          "orange"
+        ]
+      },
+      "LUNCH": {
+        "starch": [
+          "pilau",
+          "rice"
+        ],
+        "main": [
+          "chicken",
+          "lentils"
+        ],
+        "veg": [
+          "cabbage",
+          "salad"
+        ],
+        "extra": [
+          "banana",
+          "yoghurt"
+        ]
+      },
+      "DINNER": {
+        "starch": [
+          "ugali",
+          "pasta"
+        ],
+        "main": [
+          "fish",
+          "beans"
+        ],
+        "veg": [
+          "sukuma",
+          "carrots"
+        ],
+        "extra": [
+          "orange"
+        ]
+      }
+    },
+    {
+      "day": "Wednesday",
+      "BREAKFAST": {
+        "drink": [
+          "tea",
+          "juice"
+        ],
+        "starch": [
+          "chapati",
+          "bread"
+        ],
+        "protein": [
+          "sausages",
+          "eggs"
+        ],
+        "extra": [
+          "banana"
+        ]
+      },
+      "LUNCH": {
+        "starch": [
+          "rice",
+          "potatoes"
+        ],
+        "main": [
+          "beef",
+          "beans"
+        ],
+        "veg": [
+          "spinach",
+          "cabbage"
+        ],
+        "extra": [
+          "orange"
+        ]
+      },
+      "DINNER": {
+        "starch": [
+          "ugali",
+          "rice"
+        ],
+        "main": [
+          "chicken",
+          "lentils"
+        ],
+        "veg": [
+          "sukuma",
+          "salad"
+        ],
+        "extra": [
+          "yoghurt",
+          "banana"
+        ]
+      }
+    },
+    {
+      "day": "Thursday",
+      "BREAKFAST": {
+        "drink": [
+          "porridge",
+          "tea"
+        ],
+        "starch": [
+          "bread",
+          "mandazi"
+        ],
+        "protein": [
+          "eggs",
+          "beans_b"
+        ],
+        "extra": [
+          "orange",
+          "banana"
+        ]
+      },
+      "LUNCH": {
+        "starch": [
+          "ugali",
+          "rice"
+        ],
+        "main": [
+          "fish",
+          "lentils"
+        ],
+        "veg": [
+          "sukuma",
+          "carrots"
+        ],
+        "extra": [
+          "banana"
+        ]
+      },
+      "DINNER": {
+        "starch": [
+          "pasta",
+          "potatoes"
+        ],
+        "main": [
+          "beef",
+          "beans"
+        ],
+        "veg": [
+          "cabbage",
+          "spinach"
+        ],
+        "extra": [
+          "orange"
+        ]
+      }
+    },
+    {
+      "day": "Friday",
+      "BREAKFAST": {
+        "drink": [
+          "tea",
+          "porridge"
+        ],
+        "starch": [
+          "chapati",
+          "bread"
+        ],
+        "protein": [
+          "eggs",
+          "sausages"
+        ],
+        "extra": [
+          "banana"
+        ]
+      },
+      "LUNCH": {
+        "starch": [
+          "pilau",
+          "rice"
+        ],
+        "main": [
+          "chicken",
+          "beans"
+        ],
+        "veg": [
+          "cabbage",
+          "sukuma"
+        ],
+        "extra": [
+          "orange",
+          "yoghurt"
+        ]
+      },
+      "DINNER": {
+        "starch": [
+          "rice",
+          "ugali"
+        ],
+        "main": [
+          "fish",
+          "lentils"
+        ],
+        "veg": [
+          "carrots",
+          "spinach"
+        ],
+        "extra": [
+          "banana"
+        ]
+      }
+    },
+    {
+      "day": "Saturday",
+      "BREAKFAST": {
+        "drink": [
+          "tea",
+          "juice"
+        ],
+        "starch": [
+          "mandazi",
+          "bread"
+        ],
+        "protein": [
+          "sausages",
+          "eggs"
+        ],
+        "extra": [
+          "orange"
+        ]
+      },
+      "LUNCH": {
+        "starch": [
+          "rice",
+          "potatoes"
+        ],
+        "main": [
+          "beef",
+          "lentils"
+        ],
+        "veg": [
+          "salad",
+          "cabbage"
+        ],
+        "extra": [
+          "banana",
+          "yoghurt"
+        ]
+      },
+      "DINNER": {
+        "starch": [
+          "ugali",
+          "pasta"
+        ],
+        "main": [
+          "chicken",
+          "beans"
+        ],
+        "veg": [
+          "sukuma",
+          "carrots"
+        ],
+        "extra": [
+          "orange"
+        ]
+      }
+    }
+  ],
+  "bookingCurve": {
+    "3": 0.3,
+    "2": 0.48,
+    "1": 0.68,
+    "0": 0.9,
+    "cutoff": 1.0
+  },
+  "calendar": {
+    "_comment": "Offsets are days relative to today, so the sample term always looks current. Replace with fixed dates (from/to/date) for your real school calendar.",
+    "termStartOffsetDays": -140,
+    "breaks": [
+      {
+        "fromOffset": -48,
+        "toOffset": -44,
+        "label": "Mid-term break"
+      }
+    ],
+    "examWeeks": [
+      {
+        "fromOffset": -96,
+        "toOffset": -92
+      },
+      {
+        "fromOffset": -61,
+        "toOffset": -57
+      },
+      {
+        "fromOffset": -12,
+        "toOffset": -8
+      }
+    ],
+    "events": [
+      {
+        "offset": -112,
+        "label": "Founders' day"
+      },
+      {
+        "offset": -70,
+        "label": "Inter-house sports"
+      },
+      {
+        "offset": -32,
+        "label": "Cultural day"
+      },
+      {
+        "offset": 7,
+        "label": "Parents' day"
+      }
+    ]
+  }
+}
